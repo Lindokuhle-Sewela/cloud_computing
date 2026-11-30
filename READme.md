@@ -50,10 +50,6 @@ as its own commit, so the repo history documents the build-up.
 - Amazon VPC — custom network, public + private subnets
 - Amazon EC2 — backend compute
 - Amazon RDS — relational database
-- AWS IAM — roles and policies
-- AWS Lambda — serverless function
-- Amazon CloudWatch — logs, metrics, alarms
-- Git & GitHub for version control
 
 ## Project structure
 
@@ -71,9 +67,6 @@ as its own commit, so the repo history documents the build-up.
 - [x] **Stage 2 — VPC**: custom network for the backend
 - [x] **Stage 3 — EC2**: backend server inside the VPC
 - [x] **Stage 4 — RDS**: database inside the VPC
-- [ ] **Stage 5 — IAM**: least-privilege roles/policies
-- [ ] **Stage 6 — Lambda**: serverless function called from the frontend
-- [ ] **Stage 7 — CloudWatch**: monitoring/alarms across the stack
 
 ---
 
@@ -118,6 +111,3 @@ git add .
 git commit -m "Stage 2: VPC network setup"
 git push
 ```
-
-Track Verification:
-WTC-LQX8AVQN
