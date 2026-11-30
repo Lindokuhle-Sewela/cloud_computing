@@ -4,7 +4,7 @@ A tennis-themed site used as a practice project to demonstrate seven core
 AWS services, one at a time. Each stage builds on the last and is pushed
 as its own commit, so the repo history documents the build-up.
 
-**Target skills:** S3 · VPC · EC2 · RDS · IAM · Lambda · CloudWatch
+**Target skills:** S3 · VPC · EC2 · RDS 
 
 ## Live demo
 
